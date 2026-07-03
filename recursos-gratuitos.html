@@ -182,15 +182,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h1 class="anim d1">Recursos <em>gratuitos.</em></h1>
       <p class="hero__sub anim d2">Masterclass, checklists e templates — o mesmo que aplico nos negócios que acompanho. Deixa nome e email e desbloqueia tudo, já a seguir.</p>
 
-      <form class="optin anim d3" id="optinForm" novalidate>
-        <div class="optin__row">
-          <input class="optin__input" id="optinName" type="text" name="name" autocomplete="given-name" placeholder="O teu nome" required />
-          <input class="optin__input" id="optinEmail" type="email" name="email" inputmode="email" autocomplete="email" placeholder="O teu melhor email" required />
-        </div>
-        <button class="btn optin__btn" type="submit">Quero acesso →</button>
-        <div class="optin__err" id="optinErr">Preenche o nome e um email válido para desbloquear.</div>
+      <div class="optin anim d3" id="optinWrap">
+        <iframe src="https://api.leadconnectorhq.com/widget/form/RKIj7iAlmkp64nw4RLGI"
+                id="inline-RKIj7iAlmkp64nw4RLGI" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow"
+                data-form-id="RKIj7iAlmkp64nw4RLGI" data-layout-iframe-id="inline-RKIj7iAlmkp64nw4RLGI"
+                data-form-name="Forms - recursos gratuitos" title="Forms - recursos gratuitos"
+                style="width:100%;min-height:290px;border:none;border-radius:12px;background:transparent;"></iframe>
         <p class="optin__micro">Acesso imediato. Grátis. Sem enrolação.</p>
-      </form>
+      </div>
+      <script src="https://link.msgsndr.com/js/form_embed.js"></script>
     </div>
   </header>
 
@@ -288,40 +288,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   els.forEach(function(el){io.observe(el);});
 })();
 
-/* ===== Opt-in: Subscribe (Pixel + GA4, dedup por event_id) + POST GHL + desbloqueia recursos ===== */
+/* ===== Desbloqueio dos recursos após submit do form GHL (redirect ?unlocked=1) ===== */
 (function(){
-  /* ==== CONFIG ==== */
-  var GHL_ENDPOINT = '';   // <-- COLA aqui o endpoint/webhook do GHL (POST JSON). Vazio = só desbloqueia.
-  /* ================ */
-  var form=document.getElementById('optinForm'), input=document.getElementById('optinEmail'), nameEl=document.getElementById('optinName'),
-      res=document.getElementById('resources'), micro=document.querySelector('.optin__micro');
-  if(!form) return;
-  function valid(e){return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e);}
-  function uid(){var r=(''+Math.random()).slice(2);var p=(window.performance&&performance.now)?Math.round(performance.now()):0;return 'sub-'+r+'-'+p;}
-  function utms(){var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'],o={};k.forEach(function(x){o[x]=q.get(x)||'';});return o;}
-  function unlock(){
-    if(res){
-      res.classList.remove('locked');
-      res.querySelectorAll('.anim').forEach(function(el){el.classList.add('visible');});
-      var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-      setTimeout(function(){ res.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); }, 60);
-    }
-    form.classList.add('done');
-    if(micro) micro.textContent='✓ Acesso desbloqueado — está tudo aqui em baixo.';
-  }
-  form.addEventListener('submit',function(ev){
-    ev.preventDefault();
-    var email=(input.value||'').trim(), name=(nameEl.value||'').trim();
-    if(!name||!valid(email)){form.classList.add('has-error');(!name?nameEl:input).focus();return;}
-    form.classList.remove('has-error');
-    var eid=uid(), data=Object.assign({name:name,first_name:name,email:email,event_id:eid,page:'recursos'},utms());
-    try{if(typeof fbq!=='undefined')fbq('track','Subscribe',{},{eventID:eid});}catch(e){}
-    try{if(typeof gtag!=='undefined')gtag('event','subscribe',{method:'recursos',event_id:eid});}catch(e){}
-    try{if(typeof dataLayer!=='undefined')dataLayer.push({event:'subscribe',event_id:eid,email_provided:true});}catch(e){}
-    try{document.cookie='_ml_sub_eid='+eid+';path=/;max-age=1800';}catch(e){}
-    if(GHL_ENDPOINT){ fetch(GHL_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).catch(function(){}); }
-    unlock();
-  });
+  var q=new URLSearchParams(location.search);
+  if(q.get('unlocked')!=='1') return;
+  var res=document.getElementById('resources'), wrap=document.getElementById('optinWrap');
+  if(res){ res.classList.remove('locked'); res.querySelectorAll('.anim').forEach(function(el){el.classList.add('visible');}); }
+  if(wrap){ wrap.innerHTML='<p class="optin__micro" style="color:var(--green);font-weight:600;font-size:15px;">\u2713 Acesso desbloqueado \u2014 est\u00e1 tudo aqui em baixo.</p>'; }
+  try{ if(typeof fbq!=='undefined') fbq('track','Subscribe'); }catch(e){}
+  try{ if(typeof gtag!=='undefined') gtag('event','subscribe',{method:'recursos'}); }catch(e){}
+  try{ if(typeof dataLayer!=='undefined') dataLayer.push({event:'subscribe'}); }catch(e){}
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  setTimeout(function(){ if(res) res.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); }, 250);
 })();
 </script>
 </body>
