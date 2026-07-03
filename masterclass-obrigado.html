@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A tua Masterclass — Manuel Leitão</title>
+  <title>Recursos Gratuitos — Manuel Leitão</title>
   <meta name="robots" content="noindex" />
 
   <!-- Google Tag Manager -->
@@ -48,7 +48,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-TWERQKEZQ6');
-  gtag('event', 'masterclass_view');
+  gtag('event', 'recursos_view');
   </script>
   <!-- End Google Analytics 4 -->
 
@@ -104,6 +104,15 @@
     .bonus__dl{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;color:var(--green);text-decoration:none;margin-top:4px;}
     .bonus__dl:hover{color:var(--green-dark);}
 
+    /* MISSÃO */
+    .mission{padding:52px 0;}
+    .mission__inner{display:grid;grid-template-columns:1.25fr .9fr;gap:44px;align-items:center;}
+    .mission h2{font-size:clamp(24px,3.6vw,34px);font-weight:900;letter-spacing:-.02em;line-height:1.16;margin:16px 0 18px;}
+    .mission p{color:var(--muted);font-size:clamp(15px,2vw,17px);line-height:1.75;}
+    .mission p strong{color:var(--text);font-weight:600;}
+    .mission__photo{width:100%;border-radius:20px;object-fit:cover;border:1px solid var(--border);aspect-ratio:4/5;display:block;}
+    @media (max-width:700px){.mission__inner{grid-template-columns:1fr;gap:24px;}.mission__photo{max-width:300px;margin:0 auto;}}
+
     /* CTA SUAVE */
     .softcta{padding:48px 0 64px;}
     .softcta__card{background:linear-gradient(160deg,rgba(106,235,175,.06),rgba(91,156,246,.04));border:1px solid var(--border);border-radius:20px;padding:40px 32px;text-align:center;}
@@ -143,9 +152,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <header class="hero">
     <div class="container">
-      <span class="tag anim">Acesso confirmado</span>
-      <h1 class="anim d1">Está tudo aqui. <em>Vê com calma.</em></h1>
-      <p class="hero__sub anim d2">Carrega play e percorre o mapa completo — da oferta ao CRO, dos ads ao email. Enviei-te também o acesso por email, para o teres à mão.</p>
+      <span class="tag anim">Recursos gratuitos</span>
+      <h1 class="anim d1">Tudo o que uso, aberto <em>para ti.</em></h1>
+      <p class="hero__sub anim d2">O mesmo que aplico nos negócios que acompanho — masterclass, checklists e templates. De graça, e sem enrolação.</p>
     </div>
   </header>
 
@@ -170,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="bonus">
     <div class="container">
       <div class="bonus__head anim">
-        <h2>Os teus bónus para download</h2>
+        <h2>Recursos para download</h2>
         <p>Para aplicares enquanto vês — não só teoria.</p>
       </div>
       <div class="bonus__grid">
@@ -186,6 +195,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>A estrutura de oferta que uso para transformar produto em proposta irrecusável.</p>
           <a class="bonus__dl" href="URL_BONUS_2" download>Descarregar →</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A MINHA MISSÃO -->
+  <section class="mission">
+    <div class="container">
+      <div class="mission__inner anim">
+        <div class="mission__text">
+          <span class="tag">A minha missão</span>
+          <h2>Elevar o e-commerce português ao nível de <em>lá fora.</em></h2>
+          <p>Vendo online há 13 anos e vi de perto o quanto o ecom cá ainda está atrás do que se faz nos mercados grandes. <strong>Quero mudar isso.</strong><br><br>Partilho aqui, de graça, o mesmo que aplico nos negócios que acompanho — sistema, dados e execução real, sem teoria vazia. Quanto mais marcas portuguesas houver a jogar o jogo a sério, melhor fica o mercado inteiro. É isso que quero ajudar a construir — não a vender cursos, mas porque também sou fundador.</p>
+        </div>
+        <img class="mission__photo" src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a274936da24932f126a0899.jpg" alt="Manuel Leitão" />
       </div>
     </div>
   </section>
