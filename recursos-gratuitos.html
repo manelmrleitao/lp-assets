@@ -100,12 +100,14 @@
     .optin.done .optin__micro{color:var(--green);font-weight:600;}
     .optin__btn{width:100%;margin-top:10px;}
 
-    /* RECURSOS — pré-visualização com blur até opt-in */
+    /* RECURSOS — 2 módulos com blur até opt-in */
     #resources{position:relative;}
-    #resources .res-content{transition:filter .45s ease,opacity .45s ease;}
-    #resources.locked .res-content{filter:blur(8px);opacity:.65;pointer-events:none;user-select:none;}
-    .res-lock{display:none;}
-    #resources.locked .res-lock{display:flex;position:absolute;inset:0;z-index:5;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;text-align:center;padding:48px 24px 24px;}
+    .mod{position:relative;}
+    #resources .mod__content{transition:filter .45s ease,opacity .45s ease;}
+    #resources.locked .mod__content{filter:blur(8px);opacity:.6;pointer-events:none;user-select:none;}
+    .mod__lock{display:none;}
+    #resources.locked .mod__lock{display:flex;position:absolute;inset:0;z-index:5;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;}
+    #resources.locked .mod__lock--top{justify-content:flex-start;padding-top:48px;}
     .res-lock__ic{width:58px;height:58px;border-radius:50%;background:rgba(106,235,175,.12);border:1px solid rgba(106,235,175,.4);display:flex;align-items:center;justify-content:center;color:var(--green);box-shadow:0 0 30px -8px rgba(106,235,175,.4);}
     .res-lock__txt{font-size:16px;font-weight:700;color:var(--text);}
     .res-lock__sub{font-size:14px;color:var(--muted);max-width:300px;}
@@ -196,63 +198,64 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 data-form-id="RKIj7iAlmkp64nw4RLGI" data-layout-iframe-id="inline-RKIj7iAlmkp64nw4RLGI"
                 data-form-name="Forms - recursos gratuitos" title="Forms - recursos gratuitos"
                 style="width:100%;min-height:290px;border:none;border-radius:12px;background:transparent;"></iframe>
-        <p class="optin__micro">Acesso imediato e gratuito.</p>
+        <p class="optin__micro">Regista o teu nome e e-mail para teres acesso imediato e gratuito.</p>
       </div>
       <script src="https://link.msgsndr.com/js/form_embed.js"></script>
     </div>
   </header>
 
-  <!-- ===== RECURSOS (pré-visualização com blur; desbloqueiam após o opt-in) ===== -->
+  <!-- ===== RECURSOS (2 módulos bloqueados; desbloqueiam após o opt-in) ===== -->
   <div id="resources" class="locked">
-    <div class="res-lock">
-      <div class="res-lock__ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
-      <div class="res-lock__txt">Conteúdo bloqueado</div>
-      <div class="res-lock__sub">Deixa o teu nome e email acima para desbloquear.</div>
-    </div>
-    <div class="res-content">
 
-    <!-- VÍDEO (placeholder — substituir amanhã) -->
+    <!-- MÓDULO 1: VÍDEO -->
     <section class="video">
       <div class="container">
-        <div class="video__frame anim">
-          <div class="video__ph">
-            <div class="video__ph-inner">
-              <div class="video__play">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="#0a0a0a"><polygon points="6,4 20,12 6,20"/></svg>
+        <div class="mod">
+          <div class="mod__content">
+            <div class="video__frame anim">
+              <div class="video__ph">
+                <div class="video__ph-inner">
+                  <div class="video__play"><svg width="24" height="24" viewBox="0 0 24 24" fill="#0a0a0a"><polygon points="6,4 20,12 6,20"/></svg></div>
+                  <span>Masterclass — adiciono o vídeo aqui</span>
+                  <span class="small">(placeholder · substituir por &lt;video&gt; ou embed)</span>
+                </div>
               </div>
-              <span>Masterclass — adiciono o vídeo aqui</span>
-              <span class="small">(placeholder · substituir por &lt;video&gt; ou embed)</span>
             </div>
           </div>
+          <div class="mod__lock mod__lock--top"><div class="res-lock__ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div class="res-lock__txt">Conteúdo bloqueado</div><div class="res-lock__sub">Preenche o formulário acima para desbloquear.</div></div>
         </div>
       </div>
     </section>
 
-    <!-- DOWNLOADS -->
+    <!-- MÓDULO 2: DOWNLOADS -->
     <section class="bonus">
       <div class="container">
-        <div class="bonus__head anim">
-          <h2>Recursos para download</h2>
-          <p>Para aplicares enquanto vês — não só teoria.</p>
-        </div>
-        <div class="bonus__grid">
-          <div class="bonus__item anim">
-            <div class="bonus__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
-            <h3>Checklist do Sistema</h3>
-            <p>Os pontos que revejo em cada marca — da oferta às finanças.</p>
-            <a class="bonus__dl" href="URL_BONUS_1" download>Descarregar →</a>
+        <div class="mod">
+          <div class="mod__content">
+            <div class="bonus__head anim">
+              <h2>Recursos para download</h2>
+              <p>Para aplicares enquanto vês — não só teoria.</p>
+            </div>
+            <div class="bonus__grid">
+              <div class="bonus__item anim">
+                <div class="bonus__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+                <h3>Checklist do Sistema</h3>
+                <p>Os pontos que revejo em cada marca — da oferta às finanças.</p>
+                <a class="bonus__dl" href="URL_BONUS_1" download>Descarregar →</a>
+              </div>
+              <div class="bonus__item anim d1">
+                <div class="bonus__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+                <h3>Template de Oferta</h3>
+                <p>A estrutura que uso para transformar produto em proposta irrecusável.</p>
+                <a class="bonus__dl" href="URL_BONUS_2" download>Descarregar →</a>
+              </div>
+            </div>
           </div>
-          <div class="bonus__item anim d1">
-            <div class="bonus__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-            <h3>Template de Oferta</h3>
-            <p>A estrutura que uso para transformar produto em proposta irrecusável.</p>
-            <a class="bonus__dl" href="URL_BONUS_2" download>Descarregar →</a>
-          </div>
+          <div class="mod__lock"><div class="res-lock__ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div class="res-lock__txt">Conteúdo bloqueado</div><div class="res-lock__sub">Preenche o formulário acima para desbloquear.</div></div>
         </div>
       </div>
     </section>
 
-    </div>
   </div>
   <!-- ===== /RECURSOS ===== -->
 
@@ -277,7 +280,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </footer>
 
   <button id="backTop" aria-label="Voltar ao topo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18,15 12,9 6,15"/></svg></button>
-  <a href="#optinWrap" id="stickyCta" class="sticky-cta">Quero os recursos →</a>
+  <a href="#optinWrap" id="stickyCta" class="sticky-cta">Quero os recursos gratuitos →</a>
 
 </div>
 
