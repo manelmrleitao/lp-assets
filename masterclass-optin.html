@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masterclass Gratuita — Manuel Leitão</title>
+  <meta name="description" content="Masterclass gratuita de e-commerce: o mapa completo que aplico nos negócios que acompanho — da oferta ao CRO, dos ads ao email." />
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-M8FH6N6L');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1901126810554894');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1901126810554894&ev=PageView&noscript=1"/></noscript>
+  <!-- End Meta Pixel -->
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "x40u8aa4kr");
+  </script>
+  <!-- End Microsoft Clarity -->
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TWERQKEZQ6"></script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TWERQKEZQ6');
+  </script>
+  <!-- End Google Analytics 4 -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet" />
+
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --green:#6aebaf; --green-dark:#4dd494; --blue:#5b9cf6;
+      --bg:#0a0a0a; --bg2:#111111; --border:rgba(255,255,255,0.08);
+      --text:#f0f0f0; --muted:#aaa; --dim:#666;
+    }
+    html{scroll-behavior:smooth;}
+    html,body{background:#0a0a0a!important;color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;min-height:100vh;-webkit-font-smoothing:antialiased;}
+    canvas#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+    .wrap{position:relative;z-index:1;}
+    .container{width:100%;max-width:1080px;margin:0 auto;padding:0 22px;}
+    .container--narrow{max-width:720px;}
+    em{font-style:italic;color:var(--green);font-weight:inherit;}
+    .grad{background:linear-gradient(120deg,#6aebaf,#5b9cf6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+    a{color:inherit;}
+
+    /* NAVBAR */
+    .nav{display:flex;align-items:center;justify-content:center;padding:20px 22px;border-bottom:1px solid var(--border);}
+    .nav__brand{font-size:15px;font-weight:700;letter-spacing:-.01em;text-decoration:none;color:var(--text);}
+    .nav__brand span{color:var(--green);}
+
+    /* TAG */
+    .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);border:1px solid rgba(106,235,175,.3);border-radius:100px;padding:5px 15px;}
+
+    /* HERO */
+    .hero{padding:64px 0 72px;text-align:center;}
+    .hero h1{font-size:clamp(30px,5.6vw,54px);font-weight:900;line-height:1.1;letter-spacing:-.025em;margin:22px auto 20px;max-width:900px;}
+    .hero__sub{font-size:clamp(16px,2.4vw,19px);color:var(--muted);max-width:640px;margin:0 auto 34px;line-height:1.65;}
+
+    /* FORM */
+    .optin{max-width:520px;margin:0 auto;}
+    .optin__row{display:flex;gap:10px;}
+    .optin__input{flex:1;min-width:0;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:16px 18px;color:var(--text);font-size:16px;font-family:inherit;transition:border-color .2s;}
+    .optin__input::placeholder{color:var(--dim);}
+    .optin__input:focus{outline:none;border-color:rgba(106,235,175,.5);}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#0a0a0a;font-size:16px;font-weight:800;padding:16px 26px;border:none;border-radius:12px;cursor:pointer;text-decoration:none;font-family:inherit;white-space:nowrap;transition:background .2s,transform .15s;}
+    .btn:hover{background:var(--green-dark);transform:translateY(-1px);}
+    .btn--full{width:100%;}
+    .optin__micro{font-size:13.5px;color:var(--dim);margin-top:14px;}
+    .optin__err{display:none;color:#ff6b6b;font-size:13.5px;margin-top:10px;text-align:left;}
+    .optin.has-error .optin__err{display:block;}
+    .optin.has-error .optin__input{border-color:#ff6b6b;}
+
+    /* PROVA SOCIAL */
+    .proof{padding:26px 0 56px;}
+    .proof__card{background:rgba(255,255,255,0.02);border:1px solid var(--border);border-radius:20px;padding:28px;display:flex;align-items:center;gap:28px;max-width:820px;margin:0 auto;}
+    .proof__photo{width:96px;height:96px;border-radius:16px;object-fit:cover;flex-shrink:0;border:1px solid var(--border);}
+    .proof__stats{display:flex;flex-wrap:wrap;gap:22px 34px;}
+    .proof__stat b{display:block;font-size:clamp(22px,3vw,28px);font-weight:900;line-height:1;letter-spacing:-.02em;}
+    .proof__stat span{font-size:13px;color:var(--muted);}
+
+    /* VISÃO */
+    .vision{padding:56px 0 72px;}
+    .vision__inner{max-width:720px;margin:0 auto;text-align:center;}
+    .vision h2{font-size:clamp(24px,4vw,36px);font-weight:900;letter-spacing:-.02em;line-height:1.2;margin:18px 0 24px;}
+    .vision p{font-size:clamp(16px,2.2vw,18px);color:var(--muted);line-height:1.8;text-align:left;}
+    .vision p strong{color:var(--text);font-weight:600;}
+    .vision__sign{margin-top:24px;font-size:15px;color:var(--dim);text-align:left;}
+    .vision__cta{margin-top:40px;}
+
+    /* FOOTER */
+    .foot{border-top:1px solid var(--border);padding:32px 0;text-align:center;}
+    .foot__links{display:flex;gap:22px;justify-content:center;margin-bottom:14px;}
+    .foot__links a{font-size:13px;color:var(--dim);text-decoration:none;transition:color .2s;}
+    .foot__links a:hover{color:var(--muted);}
+    .foot__copy{font-size:12.5px;color:#444;}
+
+    /* SCROLL FADE */
+    .anim{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+    .anim.visible{opacity:1;transform:translateY(0);}
+    .d1{transition-delay:.1s;} .d2{transition-delay:.2s;} .d3{transition-delay:.3s;}
+    @media (prefers-reduced-motion:reduce){.anim,.anim.visible{opacity:1!important;transform:none!important;transition:none!important;}}
+
+    /* MOBILE */
+    @media (max-width:600px){
+      .hero{padding:44px 0 52px;}
+      .optin__row{flex-direction:column;}
+      .btn{width:100%;}
+      .proof__card{flex-direction:column;text-align:center;padding:24px;}
+      .proof__stats{justify-content:center;}
+    }
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8FH6N6L"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<canvas id="starfield"></canvas>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="#" class="nav__brand">Manuel Leitão <span>| Growth Partner</span></a>
+  </nav>
+
+  <!-- ============ 1. HERO ============ -->
+  <header class="hero">
+    <div class="container">
+      <span class="tag anim">Masterclass gratuita</span>
+      <h1 class="anim d1">O sistema que uso para tirar marcas online do <em>teto dos 3k-10k/mês.</em></h1>
+      <p class="hero__sub anim d2">Uma masterclass gratuita onde te mostro, por dentro, o mapa completo que aplico nos negócios que acompanho — da oferta ao CRO, dos ads ao email.</p>
+
+      <form class="optin anim d3" id="optinForm" novalidate>
+        <div class="optin__row">
+          <input class="optin__input" id="optinEmail" type="email" name="email" inputmode="email" autocomplete="email" placeholder="O teu melhor email" required />
+          <button class="btn" type="submit">Quero acesso →</button>
+        </div>
+        <div class="optin__err" id="optinErr">Escreve um email válido para receberes o acesso.</div>
+        <p class="optin__micro">Acesso imediato. Grátis. Sem enrolação.</p>
+      </form>
+    </div>
+  </header>
+
+  <!-- ============ 2. PROVA SOCIAL ============ -->
+  <section class="proof">
+    <div class="container">
+      <div class="proof__card anim">
+        <img class="proof__photo" src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a274936da24932f126a0899.jpg" alt="Manuel Leitão" />
+        <div class="proof__stats">
+          <div class="proof__stat"><b>13 anos</b><span>a vender online</span></div>
+          <div class="proof__stat"><b>+€1M</b><span>faturado com marcas próprias</span></div>
+          <div class="proof__stat"><b>+25.000</b><span>encomendas processadas</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. A MINHA VISÃO ============ -->
+  <section class="vision">
+    <div class="container container--narrow">
+      <div class="vision__inner">
+        <span class="tag anim">A minha visão</span>
+        <h2 class="anim d1">Porque é que dou isto <em>de graça.</em></h2>
+        <p class="anim d2">Muita gente pergunta-me porque partilho o que sei em vez de o guardar a sete chaves. Simples: o ecom português ainda está anos atrás do que se faz lá fora, e isso é mau para todos nós que vendemos cá. Quanto mais marcas boas houver a jogar o jogo a sério, melhor fica o mercado inteiro.<br><br>Então dou o mapa de graça. A maioria vai aplicá-lo sozinha, e ainda bem. Quem perceber que quer alguém a fazer isto ao lado, com sistema e sem teoria, sabe onde me encontrar. <strong>Não vendo cursos. Faço isto porque também sou fundador</strong> — e gostava que alguém me tivesse dado este mapa há 10 anos.</p>
+        <p class="vision__sign anim d3">— Manuel Leitão</p>
+        <div class="vision__cta anim d3">
+          <a href="#optinForm" class="btn" id="visionCta">Quero o mapa completo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="container">
+      <div class="foot__links">
+        <a href="/termos">Termos</a>
+        <a href="/privacidade">Privacidade</a>
+      </div>
+      <p class="foot__copy">© 2026 Manuel Leitão · Growth Partner</p>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+/* ===== Starfield ===== */
+(function(){
+  var c=document.getElementById('starfield'); if(!c) return;
+  var ctx=c.getContext('2d'), stars=[], W=0, H=0;
+  function resize(){
+    W=c.width=innerWidth; H=c.height=innerHeight; stars=[];
+    var n=Math.min(150, Math.floor(W*H/11000));
+    for(var i=0;i<n;i++){stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+0.2,o:Math.random()*0.5+0.15,s:Math.random()*0.35+0.08});}
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H); ctx.fillStyle='#0a0a0a'; ctx.fillRect(0,0,W,H);
+    for(var i=0;i<stars.length;i++){var s=stars[i];ctx.globalAlpha=s.o;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,6.2832);ctx.fill();s.y+=s.s;if(s.y>H){s.y=0;s.x=Math.random()*W;}}
+    ctx.globalAlpha=1; requestAnimationFrame(draw);
+  }
+  resize(); addEventListener('resize',resize); draw();
+})();
+
+/* ===== Scroll fade-in ===== */
+(function(){
+  var els=document.querySelectorAll('.anim');
+  if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visible');});return;}
+  var io=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){io.observe(el);});
+})();
+
+/* ===== Opt-in submit: Subscribe (Pixel + GA4, dedup por event_id) + UTMs/fbclid + redirect ===== */
+(function(){
+  /* ==== CONFIG (edita estes 3) ==== */
+  var GHL_ENDPOINT   = '';                       // <-- COLA aqui o endpoint/webhook do GHL (POST JSON). Deixa vazio para só redirecionar.
+  var OBRIGADO_URL   = '/masterclass-obrigado';  // <-- caminho da página de obrigado
+  /* ================================= */
+
+  var form=document.getElementById('optinForm');
+  var wrap=form, input=document.getElementById('optinEmail');
+  if(!form) return;
+
+  function uid(){ // event_id partilhado browser<->servidor (dedup CAPI)
+    var r=(''+Math.random()).slice(2); var p=(window.performance&&performance.now)?Math.round(performance.now()):0;
+    return 'sub-'+r+'-'+p;
+  }
+  function valid(e){ return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e); }
+  function utms(){
+    var q=new URLSearchParams(location.search), keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'], o={};
+    keys.forEach(function(k){ o[k]=q.get(k)||''; }); return o;
+  }
+
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var email=(input.value||'').trim();
+    if(!valid(email)){ wrap.classList.add('has-error'); input.focus(); return; }
+    wrap.classList.remove('has-error');
+
+    var eid=uid();
+    var data=Object.assign({email:email, event_id:eid, page:'masterclass-optin'}, utms());
+
+    /* Meta Pixel (browser) — Subscribe com eventID p/ deduplicar com o CAPI do servidor */
+    try{ if(typeof fbq!=='undefined') fbq('track','Subscribe',{}, {eventID:eid}); }catch(e){}
+    /* GA4 + dataLayer */
+    try{ if(typeof gtag!=='undefined') gtag('event','subscribe',{method:'masterclass', event_id:eid}); }catch(e){}
+    try{ if(typeof dataLayer!=='undefined') dataLayer.push({event:'subscribe', event_id:eid, email_provided:true}); }catch(e){}
+    /* cookie de backup (ex.: para o servidor hashear o email p/ CAPI) */
+    try{ document.cookie='_ml_sub_eid='+eid+';path=/;max-age=1800'; }catch(e){}
+
+    function go(){
+      var extra=location.search||'';   // passa UTMs/fbclid para a /obrigado
+      window.location.href=OBRIGADO_URL + extra;
+    }
+
+    if(GHL_ENDPOINT){
+      var done=false, finish=function(){ if(!done){done=true; go();} };
+      fetch(GHL_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+        .then(finish).catch(finish);
+      setTimeout(finish, 2500); // fallback: nunca prende o utilizador
+    } else {
+      go();
+    }
+  });
+})();
+</script>
+</body>
+</html>
