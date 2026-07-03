@@ -157,6 +157,14 @@
       .btn{width:100%;}
       .bonus__grid{grid-template-columns:1fr;}
     }
+    /* back-to-top + sticky CTA */
+    #optinWrap{scroll-margin-top:84px;}
+    #backTop{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:12px;border:1px solid rgba(106,235,175,.35);background:rgba(10,10,10,.85);color:var(--green);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:90;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .3s,transform .3s,border-color .2s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
+    #backTop.on{opacity:1;pointer-events:auto;transform:none;}
+    #backTop:hover{border-color:var(--green);box-shadow:0 0 24px -6px rgba(106,235,175,.5);}
+    .sticky-cta{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(20px);z-index:85;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(120deg,#29c97a 0%,#6aebaf 60%,#9ef5d0 100%);color:#0a0a0a;font-weight:800;font-size:15px;padding:14px 24px;border-radius:12px;text-decoration:none;box-shadow:0 8px 30px -8px rgba(106,235,175,.55);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;white-space:nowrap;}
+    .sticky-cta.on{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0);}
+    @media (max-width:600px){.sticky-cta{font-size:14px;padding:13px 20px;bottom:16px;}#backTop{bottom:74px;right:16px;}}
   </style>
 </head>
 <body>
@@ -171,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <nav class="navbar">
     <div class="container">
       <div class="navbar__inner">
-        <a href="/" class="navbar__brand">Manuel Leitão<span> | Growth Partner</span></a>
+        <span class="navbar__brand">Manuel Leitão<span> | Growth Partner</span></span>
       </div>
     </div>
   </nav>
@@ -268,6 +276,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </footer>
 
+  <button id="backTop" aria-label="Voltar ao topo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18,15 12,9 6,15"/></svg></button>
+  <a href="#optinWrap" id="stickyCta" class="sticky-cta">Quero os recursos →</a>
+
 </div>
 
 <script>
@@ -300,6 +311,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   try{ if(typeof dataLayer!=='undefined') dataLayer.push({event:'subscribe'}); }catch(e){}
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   setTimeout(function(){ if(res) res.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); }, 250);
+})();
+/* ===== Back-to-top + Sticky CTA ===== */
+(function(){
+  var top=document.getElementById('backTop'), sticky=document.getElementById('stickyCta'),
+      form=document.getElementById('optinWrap'),
+      unlocked=new URLSearchParams(location.search).get('unlocked')==='1';
+  function onScroll(){
+    var y=window.scrollY||document.documentElement.scrollTop;
+    if(top) top.classList.toggle('on', y>500);
+    if(sticky){
+      var show=false;
+      if(!unlocked && form){ show = form.getBoundingClientRect().bottom < 0; }
+      sticky.classList.toggle('on', show);
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll); onScroll();
+  if(top) top.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
 })();
 </script>
 </body>
