@@ -272,11 +272,7 @@
 
     /* ─── SOBRE MIM ─── */
     .about {
-      background-color: var(--bg2);
-      background-image:
-        linear-gradient(rgba(106,235,175,0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(106,235,175,0.04) 1px, transparent 1px);
-      background-size: 48px 48px;
+      background: transparent; /* fundo unificado — deixa ver o starfield global */
       position: relative;
     }
     .about__inner {
