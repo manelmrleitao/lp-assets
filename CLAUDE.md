@@ -1,7 +1,14 @@
 # Landing Page Mentoria — Manuel Leitão
 
 ## Descrição
-Landing page de candidatura para mentoria de e-commerce (Shopify). Público-alvo: lojas Shopify entre 3k–10k€/mês. Construída em 4 Custom Code blocks no GoHighLevel (GHL).
+Landing page de candidatura para consultoria de e-commerce (Shopify). Público-alvo: lojas Shopify entre 3k–10k€/mês. Construída em 4 Custom Code blocks no GoHighLevel (GHL).
+
+## Domínio (Dez 2026 — dois projetos SEPARADOS)
+- **REGRA (Dez 2026): a LP atual (`ghl-part1-4`, obrigado, recursos) fica SEMPRE com o modelo antigo — "Manuel Leitão | Growth Partner", © Manuel Leitão, título "Candidatura - Manuel Leitão". NADA de rebranding Orca nela.** O branding Orca ("Manuel Leitão | Orca Growth Partners", © Orca) é EXCLUSIVO da LP nova (`orca-part1/2.html`) para o domínio novo.
+- **Novo domínio da empresa: `orcagrowthpartners.com`** (GoDaddy), para a LP Orca nova.
+- Estrutura alvo: LP de candidatura na **raiz**, `/candidatura-obrigado`, `/recursos-gratuitos`.
+- `manelmrleitao.com` fica para a homepage pessoal; URLs antigos (`/lp-candidatura-ml`, `/candidatura-obrigado`) ganham **redirects SÓ depois do novo domínio estar live**.
+- Depois de live: atualizar redirects dos 2 forms (candidatura + recursos) para URLs absolutos no domínio novo, verificar domínio novo no Meta (TXT) e atualizar URLs dos ads.
 
 ---
 
@@ -73,7 +80,7 @@ Landing page de candidatura para mentoria de e-commerce (Shopify). Público-alvo
 
 ### Form settings (REGRAS CRÍTICAS — ver SKILL-landing-page.md secção GHL)
 - **Form nativo em iframe** — NUNCA form custom via API (perde leads: endpoint 404/Cloudflare)
-- On Submit: redirect com **URL COMPLETO** `https://manelmrleitao.com/obrigado` (sem domínio → https://obrigado/ = erro)
+- On Submit: redirect com **URL COMPLETO** `https://manelmrleitao.com/candidatura-obrigado` (sem domínio → erro)
 - **Não há split qualificado/não-qualificado** — tudo vai para /obrigado; qualificação é feita na call
 - Todos os campos **Required**
 - Facebook Pixel ID: `1901126810554894` (evento no submit)
@@ -140,7 +147,8 @@ URL produção: `https://manelmrleitao.github.io/lp-assets/mentoria-styles.css`
 Repo: `https://github.com/manelmrleitao/lp-assets`
 
 Para actualizar: editar → commit → push (GitHub Pages atualiza em ~1-2 min; hard refresh).
-O HTML dos blocos é colado À MÃO no GHL (a automação de browser não funciona no builder).
+O HTML dos blocos pode ser colado no GHL pelo Claude via Chrome (Dez 2026): `pbcopy < ficheiro` → bloco Custom Code → Open Code Editor → clicar no editor → cmd+A → cmd+V → Save modal → Save página → Publish. (JS direto não funciona: o builder é iframe cross-origin.)
+**Funil LIVE = "Mentoria — Landing Page fable"** (tem o domínio manelmrleitao.com; serve /lp-candidatura-ml). O funil "Mentoria — Landing Page" NÃO tem domínio — não publicar lá.
 
 ---
 
@@ -148,7 +156,7 @@ O HTML dos blocos é colado À MÃO no GHL (a automação de browser não funcio
 
 | URL | Quando |
 |---|---|
-| `/obrigado` | Todos os submits (único redirect) |
+| `/candidatura-obrigado` | Todos os submits (único redirect) — antigo `/obrigado` descontinuado Jul 2026 |
 
 Decisão Jun 2026: **não há split qualificado/não-qualificado** — o Manuel qualifica na call.
 
