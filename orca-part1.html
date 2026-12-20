@@ -1,0 +1,232 @@
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2715%27%20fill%3D%27%23041018%27%2F%3E%3Cpath%20d%3D%27M8%2042%20L8%2022%20L19%2032%20L30%2022%20L30%2042%27%20fill%3D%27none%27%20stroke%3D%27%237DD3FC%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3Cpath%20d%3D%27M36%2022%20L36%2042%20L46%2042%27%20fill%3D%27none%27%20stroke%3D%27%237DD3FC%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3Cpath%20d%3D%27M44%2034%20L54%2024%20M47%2024%20L54%2024%20L54%2031%27%20fill%3D%27none%27%20stroke%3D%27%237DD3FC%27%20stroke-width%3D%274.5%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E">
+<script>document.title="Orca Growth Partners | Consultoria E-commerce";addEventListener("DOMContentLoaded",function(){document.title="Orca Growth Partners | Consultoria E-commerce";});</script>
+
+<!-- ═══ TRACKING (GTM + Meta Pixel + Clarity + GA4) ═══ -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M8FH6N6L');</script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1901126810554894');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1901126810554894&ev=PageView&noscript=1"/></noscript>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8FH6N6L" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","x40u8aa4kr");</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TWERQKEZQ6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TWERQKEZQ6');gtag('event','orca_lp_view');</script>
+
+<!-- fontes + CSS Orca (GitHub Pages) -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&display=swap">
+<link rel="stylesheet" href="https://manelmrleitao.github.io/lp-assets/orca-styles.css">
+
+<style>
+/* ═══ ORCA · OCEANO — camada de fundo ═══ */
+html{background:#02080f!important;scroll-behavior:smooth;}
+body{background:transparent!important;}
+#oceanBg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,#0d2639 0%,#082032 26%,#051525 55%,#02090f 100%);}
+/* god rays — feixes de luz vindos da superfície */
+#oceanRays{position:fixed;top:-12vh;left:0;right:0;height:85vh;z-index:0;pointer-events:none;opacity:calc(1 - var(--depth,0));
+  background:
+    linear-gradient(100deg,transparent 28%,rgba(125,211,252,.065) 33%,transparent 40%),
+    linear-gradient(80deg,transparent 52%,rgba(125,211,252,.05) 58%,transparent 66%),
+    linear-gradient(95deg,transparent 72%,rgba(186,230,253,.045) 77%,transparent 84%);
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 95%);mask-image:linear-gradient(180deg,#000 0%,transparent 95%);
+  animation:orcaRays 14s ease-in-out infinite alternate;}
+@keyframes orcaRays{from{transform:translateX(-2.5%) skewX(0deg)}to{transform:translateX(2.5%) skewX(-1.5deg)}}
+/* escurecer com o scroll (mergulho) */
+#oceanDepth{position:fixed;inset:0;z-index:0;pointer-events:none;background:#010409;opacity:var(--depth,0);}
+canvas#ocean{position:fixed;inset:0;z-index:0;pointer-events:none;}
+/* spotlight do cursor */
+#orcaGlow{position:fixed;width:600px;height:600px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(125,211,252,.08),transparent 65%);transform:translate(-50%,-50%);opacity:0;transition:opacity .5s;mix-blend-mode:screen;}
+/* barra de progresso */
+#orcaProgress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#7dd3fc,#38bdf8);z-index:99999;pointer-events:none;}
+.lp-wrap{position:relative;z-index:1;}
+/* navbar: transparente no topo → fundo ao scroll */
+.navbar{background:rgba(2,9,15,0)!important;border-bottom:1px solid transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transition:background .35s,border-color .35s!important;}
+.navbar.orca-scrolled{background:rgba(3,13,22,.84)!important;border-bottom:1px solid rgba(255,255,255,.07)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;}
+@media(max-width:480px){.navbar{background:rgba(3,13,22,.85)!important;border-bottom:1px solid rgba(255,255,255,.07)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;}
+  .navbar__inner{display:grid;grid-template-columns:1fr auto;align-items:center;height:auto;padding:10px 0 8px;}
+  .navbar__brand{font-size:12px;}
+  .navbar .btn--green{padding:9px 13px;font-size:13px;}}
+/* secções transparentes para ver o oceano */
+.stats-bar,.grid-bg,.logos-section{background:transparent!important;}
+/* shimmer no destaque do headline */
+.hero__headline em{background:linear-gradient(110deg,#7dd3fc 20%,#eaf6ff 40%,#7dd3fc 60%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:orcaShimmer 5s linear infinite;filter:drop-shadow(0 0 22px rgba(125,211,252,.4));}
+@keyframes orcaShimmer{to{background-position:-200% 0}}
+@media(min-width:900px){.stats-bar__inner{grid-template-columns:repeat(5,1fr);}}
+/* ═══ RECIBOS - marquees horizontais ═══ */
+.receipts{padding:84px 0 40px;}
+.res-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 6%,#000 94%,transparent 100%);margin-bottom:16px;}
+.res-track{display:flex;gap:16px;width:max-content;align-items:center;}
+.res-track--r{animation:resMoveR 55s linear infinite;}
+.res-track--l{animation:resMoveL 60s linear infinite;}
+.res-track:hover{animation-play-state:paused;}
+@keyframes resMoveL{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes resMoveR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.res-card{height:320px;border-radius:14px;border:1px solid rgba(255,255,255,.09);overflow:hidden;flex-shrink:0;background:#081621;box-shadow:0 10px 36px -14px rgba(0,0,0,.6);}
+.res-card img{height:100%;width:auto;display:block;}
+.res-card--sm{height:150px;}
+@media(max-width:600px){.res-card{height:230px;}.res-card--sm{height:110px;}}
+@media(prefers-reduced-motion:reduce){.res-track--r,.res-track--l{animation:none}}
+.receipts__disclaimer{max-width:560px;margin:14px auto 0;font-size:12.5px;color:#587082;text-align:center;line-height:1.6;}
+@media(prefers-reduced-motion:reduce){#oceanRays,.hero__headline em{animation:none!important}#orcaGlow{display:none}}
+@media(max-width:768px){#orcaGlow{display:none}}
+</style>
+
+<div id="oceanBg"></div><div id="oceanRays"></div><canvas id="ocean"></canvas><div id="oceanDepth"></div>
+<div class="lp-wrap" style="color:#f0f0f0;font-family:Inter,sans-serif;line-height:1.6;min-height:100vh;display:block;background:transparent;">
+
+<nav class="navbar"><div class="container"><div class="navbar__inner"><a href="#" class="navbar__brand">Manuel Leitão<span> | Orca Growth Partners</span></a><a href="#formulario" class="btn btn--green">Candidatar-me</a></div></div></nav>
+
+<section class="hero"><div class="container">
+  <div class="qual-badge anim"><div class="qual-badge__icon"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a2c37acadacee7c3e6c8ee3.svg" alt="Shopify" style="width:22px;height:auto;display:block;"></div><div class="qual-badge__text"><span class="qual-badge__small">Para lojas Shopify</span><strong>acima dos 10.000€/mês</strong></div></div>
+  <h1 class="hero__headline anim anim-delay-1">Ajudamos lojas dos 10k aos 50k/mês<br /><em>a escalar.</em></h1>
+  <p class="hero__sub anim anim-delay-2">3M€+ em vendas B2C em Portugal, 2M€+ gerados para parceiros em 2026. Fala com a minha equipa para trabalharmos.</p>
+  <div class="vsl__wrapper anim anim-delay-2" style="max-width:780px;margin:0 auto 28px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);box-shadow:0 20px 60px -20px rgba(0,0,0,.6);"><video controls preload="metadata" playsinline webkit-playsinline x5-playsinline style="display:block;width:100%;height:auto;background:#000;"><source src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a588eea1a0f0480508b77e9.mp4#t=0.1" type="video/mp4">O teu navegador não suporta vídeo HTML5.</video></div>
+  <div class="hero__cta-row anim anim-delay-3"><a href="#formulario" class="btn btn--green-lg">Quero candidatar-me →</a></div>
+  <p class="hero__note anim anim-delay-4" style="margin-top:22px;font-size:14px;">2 minutos, candidatura gratuita. Respondo pessoalmente a todas.</p>
+  </div></section>
+
+<div class="stats-bar"><div style="width:100%;"><div class="stats-bar__inner">
+<div class="stat-item anim"><span class="stat-item__number" data-target="10" data-prefix="+" data-suffix=" anos">+10 anos</span><span class="stat-item__label">a vender online</span></div>
+<div class="stat-item anim anim-delay-1"><span class="stat-item__number" data-target="1000000" data-prefix="+€" data-format="M">+€1M</span><span class="stat-item__label">faturados com marcas próprias</span></div>
+<div class="stat-item anim anim-delay-2"><span class="stat-item__number" data-target="2000000" data-prefix="+€" data-format="M">+€2M</span><span class="stat-item__label">gerados para parceiros em 2026</span></div>
+<div class="stat-item anim anim-delay-3"><span class="stat-item__number" data-target="75000" data-prefix="+">+75.000</span><span class="stat-item__label">encomendas vendidas</span></div>
+<div class="stat-item anim anim-delay-4"><span class="stat-item__number" data-target="300000" data-prefix="+€">+€300.000</span><span class="stat-item__label">investidos em ads</span></div>
+</div></div></div>
+
+<!-- ═══ RECIBOS 2026 ═══ -->
+<section class="receipts" id="recibos"><div class="container">
+  <div class="section-header" style="text-align:center;margin-bottom:40px;">
+    <h2 class="section-title anim anim-delay-1">Números reais, direto do Shopify<br/><span class="grad-text">e do Meta Ads.</span></h2>
+    <p class="section-sub anim anim-delay-2" style="max-width:520px;margin:0 auto;">Prints nativos das lojas que acompanhamos. Dados sensíveis aparecem desfocados.</p>
+  </div>
+
+  <!-- MARQUEES DE RESULTADOS · os prints 2026 (com blur) entram aqui no lugar dos fillers -->
+  <div class="res-marquee anim"><div class="res-track res-track--r"><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomendas-nov.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/gstuds-371k-ytd.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card res-card--sm"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomenda-900.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-15k-mes.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomendas-nov.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/gstuds-371k-ytd.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card res-card--sm"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomenda-900.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-15k-mes.jpg" alt="Resultado real" loading="lazy"></div></div></div>
+  <div class="res-marquee anim"><div class="res-track res-track--l"><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-70k-whatsapp.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomendas-nov.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/gstuds-sessions-305k.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card res-card--sm"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomenda-900.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-70k-whatsapp.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomendas-nov.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/gstuds-sessions-305k.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card res-card--sm"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomenda-900.jpg" alt="Resultado real" loading="lazy"></div></div></div>
+  <div class="res-marquee anim"><div class="res-track res-track--r"><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-15k-mes.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-70k-whatsapp.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomendas-nov.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/gstuds-371k-ytd.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-15k-mes.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-70k-whatsapp.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/win-encomendas-nov.jpg" alt="Resultado real" loading="lazy"></div><div class="res-card"><img src="https://manelmrleitao.github.io/lp-assets/results2026/gstuds-371k-ytd.jpg" alt="Resultado real" loading="lazy"></div></div></div></div></div>
+
+  <p class="receipts__disclaimer anim">Resultados reais de parceiros e de marcas próprias. Não são promessa de ganhos: o resultado de cada negócio depende do trabalho, do orçamento e do mercado.</p>
+</div></section>
+
+</div><!-- /lp-wrap part1 -->
+
+<!-- ═══ VSL: autoplay sem som + overlay "clica para ativar o som" ═══ -->
+<style>
+.vsl__wrapper{position:relative;}
+#vslUnmute{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(10,10,10,.45);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);cursor:pointer;border-radius:16px;text-align:center;padding:20px;}
+#vslUnmute .vslu-ic{width:64px;height:64px;border-radius:50%;background:rgba(125,211,252,.15);border:1.5px solid rgba(125,211,252,.55);display:flex;align-items:center;justify-content:center;color:#7dd3fc;position:relative;}
+#vslUnmute .vslu-ic::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:2px solid rgba(125,211,252,.5);animation:vsluPing 2.2s cubic-bezier(0,0,.2,1) infinite;}
+@keyframes vsluPing{0%{transform:scale(.9);opacity:.8}80%,100%{transform:scale(1.45);opacity:0}}
+#vslUnmute .vslu-t{font-family:Inter,sans-serif;font-size:clamp(17px,2.6vw,22px);font-weight:800;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.7);}
+#vslUnmute .vslu-b{font-family:Inter,sans-serif;font-size:15px;font-weight:800;color:#0a0a0a;background:linear-gradient(120deg,#0ea5e9 0%,#7dd3fc 60%,#e0f2fe 100%);padding:12px 22px;border-radius:100px;box-shadow:0 4px 22px rgba(125,211,252,.4);}
+@media(prefers-reduced-motion:reduce){#vslUnmute .vslu-ic::after{animation:none}}
+</style>
+<script>
+(function(){
+  if(window._vslAuto)return;window._vslAuto=1;
+  var wrap=document.querySelector('.vsl__wrapper');
+  var v=wrap&&wrap.querySelector('video');
+  if(!v)return;
+  v.muted=true;v.setAttribute('muted','');v.loop=true;v.autoplay=true;v.playsInline=true;
+  var p;try{p=v.play();}catch(e){return;}
+  if(!p||!p.then)return;
+  p.then(function(){
+    /* autoplay ok: esconder controlos e mostrar overlay */
+    v.removeAttribute('controls');
+    var o=document.createElement('div');o.id='vslUnmute';
+    o.innerHTML='<div class="vslu-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.5 12a4.5 4.5 0 0 0-2.5-4.03v8.05A4.5 4.5 0 0 0 16.5 12z" opacity=".55"/></svg></div><div class="vslu-t">O v\u00eddeo j\u00e1 est\u00e1 a come\u00e7ar</div><div class="vslu-b">\ud83d\udd0a Clica para ativar o som</div>';
+    wrap.appendChild(o);
+    o.addEventListener('click',function(){
+      o.remove();
+      v.loop=false;v.currentTime=0;v.muted=false;v.setAttribute('controls','');
+      v.play();
+      try{if(typeof gtag==='function')gtag('event','vsl_unmute');}catch(e){}
+      try{if(window.dataLayer)dataLayer.push({event:'vsl_unmute'});}catch(e){}
+      try{if(typeof fbq==='function')fbq('trackCustom','VSLUnmute');}catch(e){}
+    });
+  }).catch(function(){
+    /* autoplay bloqueado: manter comportamento normal (thumbnail + controlos) */
+    v.loop=false;v.muted=false;
+  });
+})();
+</script>
+
+<!-- ═══ OCEANO: partículas + mergulho + interações ═══ -->
+<script>
+(function(){
+  if(window._orcaFx)return;window._orcaFx=1;
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=matchMedia('(pointer:fine)').matches;
+  /* partículas a subir (plâncton/bolhas) */
+  var c=document.getElementById('ocean');
+  if(c){var ctx=c.getContext('2d'),W,H,ps=[];
+    function rs(){W=c.width=innerWidth;H=c.height=innerHeight;ps=[];var n=Math.min(110,Math.floor(W*H/14000));for(var i=0;i<n;i++){ps.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+0.4,o:Math.random()*0.35+0.08,s:Math.random()*0.3+0.08,w:Math.random()*6.28,ws:Math.random()*0.012+0.004});}}
+    function dr(){ctx.clearRect(0,0,W,H);for(var i=0;i<ps.length;i++){var p=ps[i];ctx.globalAlpha=p.o;ctx.fillStyle='#bfe3f7';ctx.beginPath();ctx.arc(p.x+Math.sin(p.w)*8,p.y,p.r,0,6.2832);ctx.fill();if(!rm){p.y-=p.s;p.w+=p.ws;if(p.y<-4){p.y=H+4;p.x=Math.random()*W;}}}ctx.globalAlpha=1;if(!rm)requestAnimationFrame(dr);}
+    rs();addEventListener('resize',rs);dr();}
+  /* mergulho: escurecer com o scroll */
+  function depth(){var h=document.documentElement;var max=Math.max(1,h.scrollHeight-h.clientHeight);var p=h.scrollTop/max;var d=Math.min(.78,Math.pow(p,1.9)*.85);h.style.setProperty('--depth',d.toFixed(3));}
+  addEventListener('scroll',depth,{passive:true});depth();
+  /* barra de progresso */
+  var pb=document.createElement('div');pb.id='orcaProgress';document.body.appendChild(pb);
+  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;pb.style.transform='scaleX('+(max>0?(h.scrollTop/max):0)+')';}
+  addEventListener('scroll',prog,{passive:true});prog();
+  /* navbar */
+  var nav=document.querySelector('.navbar');
+  function nb(){if(nav)nav.classList.toggle('orca-scrolled',scrollY>10);}
+  addEventListener('scroll',nb,{passive:true});nb();
+  /* glow do cursor */
+  if(fine&&!rm){var gl=document.createElement('div');gl.id='orcaGlow';document.body.appendChild(gl);
+    var gx=innerWidth/2,gy=200,vx=gx,vy=gy;
+    addEventListener('mousemove',function(e){gx=e.clientX;gy=e.clientY;gl.style.opacity='1';},{passive:true});
+    (function lp(){vx+=(gx-vx)*.1;vy+=(gy-vy)*.1;gl.style.left=vx+'px';gl.style.top=vy+'px';requestAnimationFrame(lp);})();}
+  /* fade-in no scroll */
+  var els=document.querySelectorAll('.anim');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -8% 0px'});els.forEach(function(el){io.observe(el);});}
+  else{els.forEach(function(el){el.classList.add('visible');});}
+})();
+</script>
+<script>
+// ─── COUNTER ANIMATIONS (count-up) ───
+(function(){
+  function fmtVal(val,format,pre,suf){
+    if(format==='M') return pre+(val>=9.95e5?(val/1e6).toFixed(1).replace(/\.0$/,'')+'M':(val/1e3).toFixed(0)+'k');
+    if(format==='k') return pre+Math.round(val/1e3)+'k';
+    if(Math.round(val)>=1e4) return pre+Math.round(val).toLocaleString('pt-PT')+suf;
+    return pre+Math.round(val)+suf;
+  }
+  function runCounter(el){
+    if(el._done) return; el._done=true;
+    var target=parseInt(el.dataset.target), pre=el.dataset.prefix||'', suf=el.dataset.suffix||'', fmt=el.dataset.format||'';
+    var dur=1800, t0=null;
+    function ease(p){return 1-Math.pow(1-p,3);}
+    (function tick(ts){
+      if(!t0) t0=ts;
+      var p=Math.min((ts-t0)/dur,1);
+      el.textContent=fmtVal(ease(p)*target,fmt,pre,suf);
+      if(p<1) requestAnimationFrame(tick);
+    })(performance.now());
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)runCounter(e.target);});},{threshold:0.6});
+  document.querySelectorAll('[data-target]').forEach(function(el){
+    el.textContent=fmtVal(0,el.dataset.format||'',el.dataset.prefix||'',el.dataset.suffix||'');
+    io.observe(el);
+  });
+})();
+
+// ─── GHL ROW FIX ───
+(function(){
+  function fixGHLRow(){
+    // Force all GHL wrapper elements to full width
+    var selectors = ['.c-row','.c-column','.c-wrapper','.c-custom-code','.custom-code-container','.vertical'];
+    selectors.forEach(function(s){
+      document.querySelectorAll(s).forEach(function(el){
+        el.style.setProperty('width','100%','important');
+        el.style.setProperty('max-width','100%','important');
+        el.style.setProperty('min-width','0','important');
+      });
+    });
+  }
+  fixGHLRow();
+  setTimeout(fixGHLRow,100);
+  setTimeout(fixGHLRow,500);
+  window.addEventListener('load',fixGHLRow);
+})();
+</script>
