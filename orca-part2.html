@@ -4,6 +4,7 @@
 .orca-testi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:900px;margin:0 auto;}
 @media(max-width:800px){.orca-testi-grid{grid-template-columns:1fr;max-width:560px;}}
 .orca-testi{background:#081621;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:24px;}
+.orca-testi__num{display:block;font-size:30px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#7dd3fc;margin:0 0 12px;}
 .orca-testi__q{font-size:14.5px;line-height:1.65;color:#c9d9e4;margin:0 0 18px;}
 .orca-testi__a{display:flex;align-items:center;gap:12px;}
 .orca-testi__av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,rgba(125,211,252,.16),rgba(56,189,248,.16));display:flex;align-items:center;justify-content:center;font-weight:700;color:#7dd3fc;flex-shrink:0;}
@@ -29,9 +30,6 @@
 /* form */
 .orca-form{padding:60px 0 90px;}
 .orca-form__card{max-width:640px;margin:0 auto;background:#081621;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px;}
-.orca-bullets{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;max-width:760px;margin:0 auto 30px;padding:0;}
-.orca-bullets li{font-size:14px;color:#9db4c4;text-align:left;}
-.orca-bullets li::before{content:"\2713 ";color:#7dd3fc;font-weight:700;}
 /* footer */
 .orca-footer{border-top:1px solid rgba(255,255,255,.07);padding:36px 0 30px;position:relative;}
 .orca-footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(125,211,252,.6),transparent);background-size:200% 100%;animation:orcaLine 6s linear infinite;}
@@ -53,16 +51,20 @@
   </div>
   <div class="orca-testi-grid">
   <div class="orca-testi anim">
-    <p class="orca-testi__q">“Em Março lembro-me da primeira conversa com o Manuel. Não nos conhecíamos de lado nenhum e, mesmo sem conhecer o meu mercado por completo, deu-me logo alguns insights sobre a marca em que nunca tínhamos pensado. Percebi logo que era uma pessoa que nos podia ajudar muito - pela experiência, por uma forma completamente diferente de ver as coisas e por pontos de vista que eu nunca tinha considerado sobre o meu próprio negócio.”</p>
+    <span class="orca-testi__num">1</span>
+    <p class="orca-testi__q">Em Março lembro-me da primeira conversa com o Manuel. Não nos conhecíamos de lado nenhum e, mesmo sem conhecer o meu mercado por completo, deu-me logo alguns insights sobre a marca em que nunca tínhamos pensado. Percebi logo que era uma pessoa que nos podia ajudar muito - pela experiência, por uma forma completamente diferente de ver as coisas e por pontos de vista que eu nunca tinha considerado sobre o meu próprio negócio.</p>
   </div>
   <div class="orca-testi anim">
-    <p class="orca-testi__q">“Nessa altura estávamos estagnados, sem conseguir crescer, a gastar dinheiro em anúncios que não funcionavam e muitas vezes a dar prejuízo. Passados uns meses decidimos entrar em contacto com o Manuel outra vez e as coisas mudaram completamente.”</p>
+    <span class="orca-testi__num">2</span>
+    <p class="orca-testi__q">Nessa altura estávamos estagnados, sem conseguir crescer, a gastar dinheiro em anúncios que não funcionavam e muitas vezes a dar prejuízo. Passados uns meses decidimos entrar em contacto com o Manuel outra vez e as coisas mudaram completamente.</p>
   </div>
   <div class="orca-testi anim">
-    <p class="orca-testi__q">“Não tínhamos esperança no DTC - as nossas vendas eram quase todas B2B - até que em Junho faturámos o que nunca tínhamos faturado. Num mês faturámos o mesmo que em todos os meses anteriores juntos, com muito menos budget em anúncios. Números que nunca tínhamos tido, e apenas com um mês de trabalho.”</p>
+    <span class="orca-testi__num">3</span>
+    <p class="orca-testi__q">Não tínhamos esperança no DTC - as nossas vendas eram quase todas B2B - até que em Junho faturámos o que nunca tínhamos faturado. Num mês faturámos o mesmo que em todos os meses anteriores juntos, com muito menos budget em anúncios. Números que nunca tínhamos tido, e apenas com um mês de trabalho.</p>
   </div>
   <div class="orca-testi anim">
-    <p class="orca-testi__q">“O que distingue o Manuel é a forma como pensa. Muitas vezes chega com abordagens que não estás à espera, mas mantém tudo simples e claro. Fez-nos focar nos basics - e muitas vezes é exatamente isso que falta. Tem sido uma excelente oportunidade trabalhar com ele e crescer, além da excelente pessoa que é e de te conseguir manter sempre motivado. Recomendo sem dúvida.”</p>
+    <span class="orca-testi__num">4</span>
+    <p class="orca-testi__q">O que distingue o Manuel é a forma como pensa. Muitas vezes chega com abordagens que não estás à espera, mas mantém tudo simples e claro. Fez-nos focar nos basics - e muitas vezes é exatamente isso que falta. Tem sido uma excelente oportunidade trabalhar com ele e crescer, além da excelente pessoa que é e de te conseguir manter sempre motivado. Recomendo sem dúvida.</p>
   </div>
   </div>
 </div></section>
@@ -101,17 +103,13 @@ p.addEventListener('click',go);p.addEventListener('keydown',function(e){if(e.key
 
 <!-- ═══ CANDIDATURA ═══ -->
 <section class="section" id="formulario" style="padding-top:20px;"><div class="container">
-  <div class="section-header" style="text-align:center;margin-bottom:28px;">
-    <h2 class="section-title anim anim-delay-1">Ainda tens espaço para crescer.<br/><span class="grad-text">A questão é quando começas.</span></h2>
-    <p class="section-sub anim anim-delay-2" style="max-width:520px;margin:0 auto;">Analiso pessoalmente cada candidatura. Se fizer sentido trabalharmos, respondo em 24-48h.</p>
+  <div class="orca-form__card anim">
+    <div class="section-header" style="text-align:center;margin:14px 10px 6px;">
+      <h2 class="section-title">Ainda tens espaço para crescer.<br/><span class="grad-text">A questão é quando começas.</span></h2>
+      <p class="section-sub" style="max-width:480px;margin:14px auto 0;">Analiso pessoalmente cada candidatura. Se fizer sentido trabalharmos, respondo em 24-48h.</p>
+    </div>
+    <iframe src="https://api.leadconnectorhq.com/widget/survey/1YARqELpob9KZFHyzAc3" style="width:100%;min-height:560px;border:none;border-radius:12px;display:block;background:transparent;" id="1YARqELpob9KZFHyzAc3" title="Candidatura — Orca"></iframe>
   </div>
-  <ul class="orca-bullets anim">
-    <li>Diagnóstico sem compromisso</li>
-    <li>Plano de ação 30-90 dias</li>
-    <li>Só aceito quem sei que consigo ajudar</li>
-    <li>Resposta pessoal em 24-48h</li>
-  </ul>
-  <div class="orca-form__card anim"><iframe src="https://api.leadconnectorhq.com/widget/survey/1YARqELpob9KZFHyzAc3" style="width:100%;min-height:560px;border:none;border-radius:12px;display:block;background:transparent;" id="1YARqELpob9KZFHyzAc3" title="Candidatura — Orca"></iframe></div>
   <p style="text-align:center;margin-top:14px;font-size:13px;color:#587082;">Respondo a todas as candidaturas pessoalmente.</p>
 </div></section>
 <script src="https://link.msgsndr.com/js/form_embed.js"></script>
