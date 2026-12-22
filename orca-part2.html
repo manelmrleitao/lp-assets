@@ -1,0 +1,286 @@
+<style>
+/* ═══ ORCA part2 ═══ */
+/* testemunhos */
+.orca-testi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:900px;margin:0 auto;}
+@media(max-width:800px){.orca-testi-grid{grid-template-columns:1fr;max-width:560px;}}
+.orca-testi{background:#081621;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:24px;}
+.orca-testi__q{font-size:14.5px;line-height:1.65;color:#c9d9e4;margin:0 0 18px;}
+.orca-testi__a{display:flex;align-items:center;gap:12px;}
+.orca-testi__av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,rgba(125,211,252,.16),rgba(56,189,248,.16));display:flex;align-items:center;justify-content:center;font-weight:700;color:#7dd3fc;flex-shrink:0;}
+.orca-testi__n{font-weight:700;font-size:14px;color:#f0f0f0;}
+.orca-testi__m{font-size:12px;color:#587082;}
+/* sobre */
+.orca-about{padding:84px 0;}
+.orca-about__inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center;max-width:980px;margin:0 auto;}
+@media(max-width:800px){.orca-about__inner{grid-template-columns:1fr;gap:26px;}}
+.orca-about img{width:100%;border-radius:18px;border:1px solid rgba(255,255,255,.08);display:block;}
+.orca-about p{color:#9db4c4;font-size:15.5px;line-height:1.75;margin-bottom:14px;}
+.orca-about strong{color:#f0f0f0;}
+/* podcast */
+.orca-pod{padding:10px 0 40px;}
+.orca-pod__frame{position:relative;max-width:860px;margin:0 auto;border-radius:20px;overflow:hidden;border:1px solid rgba(125,211,252,.22);background:#081621;box-shadow:0 20px 60px rgba(2,10,18,.55),0 0 0 1px rgba(255,255,255,.03);aspect-ratio:16/9;cursor:pointer;}
+.orca-pod__frame img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.78);transition:filter .3s,transform .4s;}
+.orca-pod__frame:hover img{filter:brightness(.92);transform:scale(1.015);}
+.orca-pod__play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(8,22,33,.72);border:1.5px solid rgba(125,211,252,.55);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);transition:transform .25s,background .25s;box-shadow:0 0 40px rgba(125,211,252,.25);}
+.orca-pod__frame:hover .orca-pod__play{transform:translate(-50%,-50%) scale(1.08);background:rgba(14,165,233,.35);}
+.orca-pod__play svg{width:30px;height:30px;margin-left:4px;}
+.orca-pod__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.orca-pod__hint{text-align:center;font-size:13px;color:#587082;margin-top:14px;}
+/* form */
+.orca-form{padding:60px 0 90px;}
+.orca-form__card{max-width:640px;margin:0 auto;background:#081621;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px;}
+.orca-bullets{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;max-width:760px;margin:0 auto 30px;padding:0;}
+.orca-bullets li{font-size:14px;color:#9db4c4;text-align:left;}
+.orca-bullets li::before{content:"\2713 ";color:#7dd3fc;font-weight:700;}
+/* footer */
+.orca-footer{border-top:1px solid rgba(255,255,255,.07);padding:36px 0 30px;position:relative;}
+.orca-footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(125,211,252,.6),transparent);background-size:200% 100%;animation:orcaLine 6s linear infinite;}
+@keyframes orcaLine{to{background-position:-200% 0}}
+.orca-footer__in{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.orca-footer__links{display:flex;gap:22px;}
+.orca-footer a{font-size:13px;color:#587082;text-decoration:none;}
+.orca-footer a:hover{color:#9db4c4;}
+.orca-footer__copy{font-size:13px;color:#44596a;}
+@media(prefers-reduced-motion:reduce){.orca-footer::before{animation:none}}
+</style>
+
+<div class="lp-wrap" style="color:#f0f0f0;font-family:Inter,sans-serif;line-height:1.6;display:block;background:transparent;">
+
+<!-- ═══ TESTEMUNHOS ═══ -->
+<section class="section" id="parceiros" style="padding-top:40px;"><div class="container">
+  <div class="section-header" style="text-align:center;margin-bottom:40px;">
+    <h2 class="section-title anim anim-delay-1">O que dizem <span class="grad-text">os parceiros.</span></h2>
+  </div>
+  <div class="orca-testi-grid">
+  <div class="orca-testi anim">
+    <p class="orca-testi__q">“Em Março lembro-me da primeira conversa com o Manuel. Não nos conhecíamos de lado nenhum e, mesmo sem conhecer o meu mercado por completo, deu-me logo alguns insights sobre a marca em que nunca tínhamos pensado. Percebi logo que era uma pessoa que nos podia ajudar muito - pela experiência, por uma forma completamente diferente de ver as coisas e por pontos de vista que eu nunca tinha considerado sobre o meu próprio negócio.”</p>
+  </div>
+  <div class="orca-testi anim">
+    <p class="orca-testi__q">“Nessa altura estávamos estagnados, sem conseguir crescer, a gastar dinheiro em anúncios que não funcionavam e muitas vezes a dar prejuízo. Passados uns meses decidimos entrar em contacto com o Manuel outra vez e as coisas mudaram completamente.”</p>
+  </div>
+  <div class="orca-testi anim">
+    <p class="orca-testi__q">“Não tínhamos esperança no DTC - as nossas vendas eram quase todas B2B - até que em Junho faturámos o que nunca tínhamos faturado. Num mês faturámos o mesmo que em todos os meses anteriores juntos, com muito menos budget em anúncios. Números que nunca tínhamos tido, e apenas com um mês de trabalho.”</p>
+  </div>
+  <div class="orca-testi anim">
+    <p class="orca-testi__q">“O que distingue o Manuel é a forma como pensa. Muitas vezes chega com abordagens que não estás à espera, mas mantém tudo simples e claro. Fez-nos focar nos basics - e muitas vezes é exatamente isso que falta. Tem sido uma excelente oportunidade trabalhar com ele e crescer, além da excelente pessoa que é e de te conseguir manter sempre motivado. Recomendo sem dúvida.”</p>
+  </div>
+  </div>
+</div></section>
+
+<!-- ═══ ANTES / DEPOIS (sliders interativos) ═══ -->
+<section class="section"><div class="container"><div class="section-header"><h2 class="section-title anim anim-delay-1">A mesma conta, 50% menos ad spend,<br/><span class="grad-text">4x mais ROAS</span></h2><p class="section-sub anim anim-delay-2" style="max-width:520px;margin:0 auto 40px;">Sem gestor de tráfego, com a minha estrutura de ads e algum volume de criativos. Em 10 dias a faturação disparou com menos investimento.</p></div><div class="ba-reveal-wrap anim anim-delay-1"><div class="ba-reveal-header"><span class="ba-lbl ba-lbl--before">Antes</span><span class="ba-lbl ba-lbl--after">Depois</span></div><div class="ba-reveal" id="baReveal1"><div class="ba-reveal__layer"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a2749362db4a9d19ae21703.jpg" alt="Meta Ads depois"></div><div class="ba-reveal__before-layer"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a27493619b4ff338be92062.jpg" alt="Meta Ads antes"></div><div class="ba-reveal__handle" id="baHandle1"><div class="ba-reveal__btn"><svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"><polyline points="15,18 9,12 15,6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"><polyline points="9,18 15,12 9,6"/></svg></div></div></div><div class="ba-reveal-stats-row"><ul class="ba-reveal-stats-col ba-reveal-stats-col--red"><li>Ad Spend · ~€1.100 (1 mês)</li><li>ROAS médio 1.55×</li><li>CPA alto · pouco volume</li><li>€1.772 valor gerado</li></ul><ul class="ba-reveal-stats-col ba-reveal-stats-col--green"><li>Ad Spend · ~€460 (10 dias)</li><li>ROAS 7.3×</li><li>76 compras · €5.87 CPA</li><li>€3.382 valor gerado</li></ul></div></div></div></section><section class="section" style="padding-top:16px;padding-bottom:48px;"><div class="container"><div class="section-header"><h2 class="section-title anim anim-delay-1">De €2.5k a €17k/mês<br/><span class="grad-text">e ainda a crescer.</span></h2><p class="section-sub anim anim-delay-2" style="max-width:560px;margin:0 auto 36px;">Começámos pela base - oferta afinada e nova estrutura de ads. Nos primeiros dias a conversão disparou; depois foi escalar com volume de criativos, melhor copy e CRO afiado.</p></div><div class="ba-reveal-wrap anim anim-delay-1"><div class="ba-reveal-header"><span class="ba-lbl ba-lbl--before">Antes</span><span class="ba-lbl ba-lbl--after">Depois</span></div><div class="ba-reveal" id="baReveal2"><div class="ba-reveal__layer"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a40076fd50c4ff184040b21.png?v=3" alt="Shopify depois"></div><div class="ba-reveal__before-layer"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a40076f89d9cd8dc2d5e399.png" alt="Shopify antes" style="transform:scale(1.045);transform-origin:top left;"></div><div class="ba-reveal__handle" id="baHandle2"><div class="ba-reveal__btn"><svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"><polyline points="15,18 9,12 15,6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"><polyline points="9,18 15,12 9,6"/></svg></div></div></div><div class="ba-reveal-stats-row"><ul class="ba-reveal-stats-col ba-reveal-stats-col--red"><li>Abril · 2.789 sessões</li><li>57 encomendas</li><li>Tx conversão 1.82%</li><li>Faturação €2.675</li><li>AOV €47</li></ul><ul class="ba-reveal-stats-col ba-reveal-stats-col--green"><li>Julho · 7.846 sessões</li><li>315 encomendas</li><li>Tx conversão 3.54%</li><li>Faturação €17.345</li><li>AOV €55 (+17%)</li></ul></div></div></div></section><section class="section" style="padding-top:16px;padding-bottom:48px;"><div class="container"><div class="section-header"><h2 class="section-title anim anim-delay-1">De 4 vendas para 113<br/><span class="grad-text">com o mesmo produto.</span></h2><p class="section-sub anim anim-delay-2" style="max-width:560px;margin:0 auto 36px;">Trabalho feito com conteúdo orgânico com comunidade já existente.</p></div><div class="ba-reveal-wrap anim anim-delay-1"><div class="ba-reveal-header"><span class="ba-lbl ba-lbl--before">Antes</span><span class="ba-lbl ba-lbl--after">Depois</span></div><div class="ba-reveal" id="baReveal3"><div class="ba-reveal__layer"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a274937f607d4002bd76126.jpg" alt="Meta depois"></div><div class="ba-reveal__before-layer"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a274937f607d4002bd76124.jpg" alt="Meta antes"></div><div class="ba-reveal__handle" id="baHandle3"><div class="ba-reveal__btn"><svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"><polyline points="15,18 9,12 15,6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"><polyline points="9,18 15,12 9,6"/></svg></div></div></div><div class="ba-reveal-stats-row"><ul class="ba-reveal-stats-col ba-reveal-stats-col--red"><li>861 visitas</li><li>Tx conversão 0.34%</li><li>4 encomendas</li><li>Faturação €94</li></ul><ul class="ba-reveal-stats-col ba-reveal-stats-col--green"><li>9.827 visitas</li><li>Tx conversão 1.08%</li><li>113 encomendas</li><li>Faturação €3.523</li></ul>
+</div>
+<div style="text-align:center;margin-top:40px;"><a href="#formulario" class="btn btn--green-lg anim">Quero o mesmo para o meu negócio →</a></div></div></div></section>
+
+<!-- ═══ SOBRE ═══ -->
+<section class="orca-about" id="sobre"><div class="container">
+  <div class="orca-about__inner">
+    <img class="anim" src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a274936da24932f126a0899.jpg" alt="Manuel Leitão" loading="lazy">
+    <div>
+      <h2 class="section-title anim anim-delay-1" style="text-align:left;margin:14px 0 18px;">Não falo de teoria.<br/><span class="grad-text">Falo do que faço diariamente.</span></h2>
+      <p class="anim anim-delay-2">De engenheiro a <strong>growth partner</strong>. Vendo online há <strong>13 anos</strong> - já passei pelo 3k/mês, pelo 10k, pelo 50k até <strong>+100k/mês</strong> com marcas próprias a vender exclusivamente para Portugal.</p>
+      <p class="anim anim-delay-3">A <strong>Orca Growth Partners</strong> é a estrutura onde aplico esse sistema aos negócios que acompanho: anúncios, CRO, email e finanças - tudo medido, tudo com prints.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- ═══ PODCAST ═══ -->
+<section class="section orca-pod" id="podcast"><div class="container">
+  <div class="section-header" style="text-align:center;margin-bottom:34px;">
+    <h2 class="section-title anim anim-delay-1">Queres ir mais fundo?<br/><span class="grad-text">Ouve a conversa completa.</span></h2>
+    <p class="section-sub anim anim-delay-2" style="max-width:560px;margin:0 auto;">Uma conversa longa sobre e-commerce em Portugal: como penso, como trabalho e os bastidores das marcas que acompanhamos.</p>
+  </div>
+  <div class="orca-pod__frame anim" id="orcaPod" role="button" aria-label="Reproduzir podcast" tabindex="0">
+    <img src="https://i.ytimg.com/vi/A-h6MW4eKvE/maxresdefault.jpg" alt="Podcast Manuel Leitão" loading="lazy">
+    <div class="orca-pod__play"><svg viewBox="0 0 24 24" fill="#e0f2fe"><path d="M8 5v14l11-7z"/></svg></div>
+  </div>
+  <p class="orca-pod__hint anim">▶ Podcast completo no YouTube — carrega para ver aqui.</p>
+</div></section>
+<script>(function(){var p=document.getElementById('orcaPod');if(!p)return;function go(){if(p._on)return;p._on=1;p.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/A-h6MW4eKvE?autoplay=1&rel=0" title="Podcast Manuel Leitão" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';p.style.cursor='default';}
+p.addEventListener('click',go);p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});})();</script>
+
+<!-- ═══ CANDIDATURA ═══ -->
+<section class="section" id="formulario" style="padding-top:20px;"><div class="container">
+  <div class="section-header" style="text-align:center;margin-bottom:28px;">
+    <h2 class="section-title anim anim-delay-1">Ainda tens espaço para crescer.<br/><span class="grad-text">A questão é quando começas.</span></h2>
+    <p class="section-sub anim anim-delay-2" style="max-width:520px;margin:0 auto;">Analiso pessoalmente cada candidatura. Se fizer sentido trabalharmos, respondo em 24-48h.</p>
+  </div>
+  <ul class="orca-bullets anim">
+    <li>Diagnóstico sem compromisso</li>
+    <li>Plano de ação 30-90 dias</li>
+    <li>Só aceito quem sei que consigo ajudar</li>
+    <li>Resposta pessoal em 24-48h</li>
+  </ul>
+  <div class="orca-form__card anim"><iframe src="https://api.leadconnectorhq.com/widget/survey/1YARqELpob9KZFHyzAc3" style="width:100%;min-height:560px;border:none;border-radius:12px;display:block;background:transparent;" id="1YARqELpob9KZFHyzAc3" title="Candidatura — Orca"></iframe></div>
+  <p style="text-align:center;margin-top:14px;font-size:13px;color:#587082;">Respondo a todas as candidaturas pessoalmente.</p>
+</div></section>
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="orca-footer"><div class="container"><div class="orca-footer__in">
+  <span class="orca-footer__copy" style="display:flex;align-items:center;gap:10px;"><svg viewBox="0 0 172 172" width="26" height="26" style="display:block;border-radius:8px;" role="img" aria-label="Orca Growth Partners"><rect x="0" y="0" width="172" height="172" rx="44" fill="#FFFFFF"/><g transform="translate(86 89) scale(0.72) translate(-104 -53)"><path fill="#0A0A0A" d="M199 76 C188 59 170 46 146 43 C118 40 92 42 70 38 C56 35 46 31 38 23 C40 42 50 58 66 70 C92 88 130 98 162 96 C182 94 194 87 199 76 Z"/><path fill="#0A0A0A" d="M98 43 C103 26 103 10 96 -6 C110 12 122 30 140 45 Z"/><path fill="#0A0A0A" d="M34 19 C30 26 20 30 10 38 C20 37 28 37 36 38 C32 44 30 52 32 60 C38 52 44 44 50 36 Z"/><path fill="#0A0A0A" d="M136 94 C127 103 113 109 94 113 C109 104 117 98 122 94 Z"/><path fill="#FFFFFF" d="M146 56 C155 52 167 53 178 60 C166 60 155 60 146 56 Z"/><path fill="#FFFFFF" d="M195 80 C183 89 158 94 132 92 C106 90 86 82 68 68 C88 77 112 83 136 84 C160 85 180 84 195 80 Z"/></g></svg>© 2026 Orca Growth Partners</span>
+  <div class="orca-footer__links">
+    <a href="#" data-legal="termos">Termos</a>
+    <a href="#" data-legal="privacidade">Privacidade</a>
+  </div>
+</div></div></footer>
+
+</div><!-- /lp-wrap part2 -->
+
+<!-- ═══ MODAIS LEGAIS: Termos & Privacidade (sem páginas novas / pontos de fuga) ═══ -->
+<style>
+.legal-modal{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;padding:20px;}
+.legal-modal.on{display:flex;}
+.legal-modal__bg{position:absolute;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);}
+.legal-modal__card{position:relative;max-width:640px;width:100%;max-height:80vh;overflow-y:auto;background:#081621;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:32px 28px;font-family:Inter,sans-serif;font-size:14px;line-height:1.7;-webkit-overflow-scrolling:touch;}
+.legal-modal__card h3{color:#f0f0f0;font-size:20px;font-weight:800;margin:0 0 4px;}
+.legal-modal__card .legal-upd{color:#555;font-size:12px;margin:0 0 18px;}
+.legal-modal__card h4{color:#f0f0f0;font-size:15px;font-weight:700;margin:20px 0 6px;}
+.legal-modal__card p,.legal-modal__card li{color:#aaa;margin:0 0 12px;}
+.legal-modal__card ul{margin:0 0 12px;padding-left:20px;}
+.legal-modal__card li{margin-bottom:6px;}
+.legal-modal__card a{color:#7dd3fc;text-decoration:none;}
+.legal-modal__close{position:sticky;top:0;float:right;margin:-12px -8px 0 12px;width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:#102435;color:#aaa;font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.legal-modal__close:hover{color:#f0f0f0;border-color:rgba(125,211,252,.5);}
+@media(max-width:600px){.legal-modal__card{padding:26px 20px;max-height:86vh;}}
+</style>
+
+<div class="legal-modal" id="legalTermos" role="dialog" aria-modal="true" aria-label="Termos e Condições">
+  <div class="legal-modal__bg" data-legal-close></div>
+  <div class="legal-modal__card">
+    <button class="legal-modal__close" data-legal-close aria-label="Fechar">&times;</button>
+    <h3>Termos e Condições</h3>
+    <p class="legal-upd">Última atualização: julho de 2026</p>
+    <h4>1. O site</h4>
+    <p>Este site é operado pela Orca Growth Partners, de Manuel Leitão, e tem como finalidade apresentar os seus serviços de consultoria para negócios online e disponibilizar conteúdos e recursos educativos.</p>
+    <h4>2. Candidaturas</h4>
+    <p>O envio de uma candidatura através do formulário não garante a aceitação como cliente. Cada candidatura é analisada individualmente e a resposta é dada, em regra, no prazo de 24-48h úteis. A candidatura é gratuita e não cria qualquer vínculo contratual.</p>
+    <h4>3. Resultados</h4>
+    <p>Os resultados apresentados neste site (faturação, ROAS, conversões e semelhantes) são exemplos reais de projetos próprios ou acompanhados e servem apenas para fins ilustrativos. Não constituem promessa nem garantia de resultados: o desempenho de cada negócio depende de múltiplos fatores fora do controlo do consultor.</p>
+    <h4>4. Conteúdos e propriedade intelectual</h4>
+    <p>Todos os conteúdos deste site (textos, imagens, vídeos, checklists e templates) são propriedade da Orca Growth Partners / Manuel Leitão, salvo indicação em contrário. É permitida a utilização pessoal dos recursos gratuitos; não é permitida a sua revenda ou redistribuição sem autorização.</p>
+    <h4>5. Contacto</h4>
+    <p>Para qualquer questão sobre estes termos: <a href="mailto:manelmrleitao@gmail.com">manelmrleitao@gmail.com</a>.</p>
+  </div>
+</div>
+
+<div class="legal-modal" id="legalPrivacidade" role="dialog" aria-modal="true" aria-label="Política de Privacidade">
+  <div class="legal-modal__bg" data-legal-close></div>
+  <div class="legal-modal__card">
+    <button class="legal-modal__close" data-legal-close aria-label="Fechar">&times;</button>
+    <h3>Política de Privacidade</h3>
+    <p class="legal-upd">Última atualização: julho de 2026</p>
+    <h4>1. Responsável pelo tratamento</h4>
+    <p>Orca Growth Partners (Manuel Leitão) · contacto: <a href="mailto:manelmrleitao@gmail.com">manelmrleitao@gmail.com</a>.</p>
+    <h4>2. Dados que recolhemos</h4>
+    <ul>
+      <li><strong style="color:#ccc">Formulários:</strong> nome, apelido, e-mail, telemóvel e informação sobre o teu negócio (faturação, antiguidade, desafios) — apenas quando os submetes voluntariamente.</li>
+      <li><strong style="color:#ccc">Navegação:</strong> dados de utilização recolhidos por cookies e tecnologias semelhantes (ver ponto 5).</li>
+    </ul>
+    <h4>3. Finalidades</h4>
+    <ul>
+      <li>Analisar e responder a candidaturas à consultoria;</li>
+      <li>Enviar os recursos gratuitos pedidos e comunicações relacionadas (com o teu consentimento, que podes retirar a qualquer momento no link de cancelamento presente em todos os e-mails);</li>
+      <li>Medir e melhorar o desempenho do site e das campanhas.</li>
+    </ul>
+    <h4>4. Onde ficam os dados</h4>
+    <p>Os dados dos formulários são geridos na plataforma CRM utilizada por este site (HighLevel Inc.) e tratados de acordo com as suas garantias de proteção de dados. Não vendemos nem cedemos os teus dados a terceiros para fins de marketing.</p>
+    <h4>5. Cookies e ferramentas de medição</h4>
+    <p>Este site utiliza ferramentas de análise e publicidade que podem usar cookies: Meta Pixel (Meta Platforms), Google Analytics e Google Tag Manager (Google) e Microsoft Clarity (Microsoft). Estas ferramentas ajudam a perceber como o site é utilizado e a medir campanhas. Podes gerir ou bloquear cookies nas definições do teu navegador.</p>
+    <h4>6. Prazo de conservação</h4>
+    <p>Conservamos os teus dados apenas enquanto forem necessários para as finalidades acima, ou até pedires a sua eliminação.</p>
+    <h4>7. Os teus direitos (RGPD)</h4>
+    <p>Tens direito de acesso, retificação, apagamento, limitação, oposição e portabilidade dos teus dados. Para exercer qualquer direito, escreve para <a href="mailto:manelmrleitao@gmail.com">manelmrleitao@gmail.com</a>. Tens ainda o direito de apresentar reclamação à CNPD (<a href="https://www.cnpd.pt" target="_blank" rel="noopener">cnpd.pt</a>).</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  if(window._fblLegal)return;window._fblLegal=1;
+  function open(id){var m=document.getElementById(id);if(m){m.classList.add('on');document.documentElement.style.overflow='hidden';}}
+  function closeAll(){document.querySelectorAll('.legal-modal.on').forEach(function(m){m.classList.remove('on');});document.documentElement.style.overflow='';}
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-legal]');
+    if(t){e.preventDefault();open(t.getAttribute('data-legal')==='termos'?'legalTermos':'legalPrivacidade');return;}
+    if(e.target.closest('[data-legal-close]')){e.preventDefault();closeAll();}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+})();
+</script>
+
+<script>
+(function(){
+  var PAIRS=[['baReveal1','baHandle1'],['baReveal2','baHandle2'],['baReveal3','baHandle3']];
+
+  function initOne(elId, hdId){
+    var el=document.getElementById(elId);
+    if(!el||el._baOK) return false;
+    var bl=el.querySelector('.ba-reveal__before-layer');
+    if(!bl) return false;
+    var hd=document.getElementById(hdId);
+    el._baOK=true;
+    var drag=false;
+
+    function setP(p){
+      /* set both: CSS var (for handle via CSS) AND direct clip-path */
+      el.style.setProperty('--pos', p+'%');
+      bl.style.clipPath='inset(0 '+(100-p).toFixed(1)+'% 0 0)';
+      if(hd) hd.style.left=p+'%';
+    }
+    function fromX(x){
+      var r=el.getBoundingClientRect();
+      if(!r.width) return;
+      setP(Math.max(0,Math.min(100,(x-r.left)/r.width*100)));
+    }
+
+    el.addEventListener('mousedown',function(e){drag=true;fromX(e.clientX);e.preventDefault();},false);
+    window.addEventListener('mousemove',function(e){if(drag)fromX(e.clientX);},false);
+    window.addEventListener('mouseup',function(){drag=false;},false);
+    el.addEventListener('touchstart',function(e){drag=true;fromX(e.touches[0].clientX);e.preventDefault();},{passive:false});
+    window.addEventListener('touchmove',function(e){if(drag){fromX(e.touches[0].clientX);e.preventDefault();}},{passive:false});
+    window.addEventListener('touchend',function(){drag=false;},false);
+
+    /* intro sweep 90→50 when visible */
+    setP(90);
+    var v=90;
+    function sweep(){if(v<=50)return;v=Math.max(50,v-2);setP(v);requestAnimationFrame(sweep);}
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();setTimeout(sweep,400);}},{threshold:0.3});
+    io.observe(el);
+    return true;
+  }
+
+  function initAll(){PAIRS.forEach(function(p){initOne(p[0],p[1]);});}
+
+  initAll();
+  [100,300,700,1500,3000].forEach(function(d){setTimeout(initAll,d);});
+  document.addEventListener('DOMContentLoaded',initAll);
+  window.addEventListener('load',initAll);
+})();
+
+// --- SCROLL ANIMATIONS (fade-in suave ao scroll) ---
+(function(){
+  var all=document.querySelectorAll('.anim');
+  if(!('IntersectionObserver' in window)){all.forEach(function(el){el.classList.add('visible');});return;}
+  var io=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -8% 0px'});
+  function obs(){document.querySelectorAll('.anim:not(.visible)').forEach(function(el){io.observe(el);});}
+  obs(); window.addEventListener('load',obs);
+})();
+
+// --- GHL ROW FIX ---
+(function(){
+  function fixGHLRow(){
+    var selectors=['.c-row','.c-column','.c-wrapper','.c-custom-code','.custom-code-container','.vertical'];
+    selectors.forEach(function(s){
+      document.querySelectorAll(s).forEach(function(el){
+        el.style.setProperty('width','100%','important');
+        el.style.setProperty('max-width','100%','important');
+        el.style.setProperty('min-width','0','important');
+      });
+    });
+  }
+  fixGHLRow();
+  setTimeout(fixGHLRow,100);
+  setTimeout(fixGHLRow,500);
+  window.addEventListener('load',fixGHLRow);
+})();
+</script>

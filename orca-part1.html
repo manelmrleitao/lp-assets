@@ -12,7 +12,7 @@
 
 <!-- fontes + CSS Orca (GitHub Pages) -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&family=Syncopate:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://manelmrleitao.github.io/lp-assets/orca-styles.css">
 
 <style>
@@ -43,7 +43,16 @@ canvas#ocean{position:fixed;inset:0;z-index:0;pointer-events:none;}
 @media(max-width:480px){.navbar{background:rgba(3,13,22,.85)!important;border-bottom:1px solid rgba(255,255,255,.07)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;}
   .navbar__inner{display:grid;grid-template-columns:1fr auto;align-items:center;height:auto;padding:10px 0 8px;}
   .navbar__brand{font-size:12px;}
-  .navbar .btn--green{padding:9px 13px;font-size:13px;}}
+  .navbar .btn--green{padding:9px 13px;font-size:13px;}
+  .orca-brand svg{width:26px;height:26px;border-radius:7px;}
+  .orca-brand__t b{font-size:12px;}
+  .orca-brand__t small{font-size:6px;}}
+/* logo Orca na navbar */
+.orca-brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.orca-brand svg{width:30px;height:30px;border-radius:9px;display:block;flex:none;}
+.orca-brand__t{display:flex;flex-direction:column;gap:3px;font-family:'Syncopate',sans-serif;}
+.orca-brand__t b{font-size:14px;font-weight:700;letter-spacing:.14em;color:#fff;line-height:1;}
+.orca-brand__t small{font-size:6.5px;font-weight:400;letter-spacing:.46em;color:#7dd3fc;line-height:1;}
 /* secções transparentes para ver o oceano */
 .stats-bar,.grid-bg,.logos-section{background:transparent!important;}
 /* shimmer no destaque do headline */
@@ -72,7 +81,7 @@ canvas#ocean{position:fixed;inset:0;z-index:0;pointer-events:none;}
 <div id="oceanBg"></div><div id="oceanRays"></div><canvas id="ocean"></canvas><div id="oceanDepth"></div>
 <div class="lp-wrap" style="color:#f0f0f0;font-family:Inter,sans-serif;line-height:1.6;min-height:100vh;display:block;background:transparent;">
 
-<nav class="navbar"><div class="container"><div class="navbar__inner"><a href="#" class="navbar__brand">Manuel Leitão<span> | Orca Growth Partners</span></a><a href="#formulario" class="btn btn--green">Candidatar-me</a></div></div></nav>
+<nav class="navbar"><div class="container"><div class="navbar__inner"><a href="#" class="navbar__brand orca-brand"><svg viewBox="0 0 172 172" role="img" aria-label="Orca Growth Partners"><rect x="0" y="0" width="172" height="172" rx="44" fill="#FFFFFF"/><g transform="translate(86 89) scale(0.72) translate(-104 -53)"><path fill="#0A0A0A" d="M199 76 C188 59 170 46 146 43 C118 40 92 42 70 38 C56 35 46 31 38 23 C40 42 50 58 66 70 C92 88 130 98 162 96 C182 94 194 87 199 76 Z"/><path fill="#0A0A0A" d="M98 43 C103 26 103 10 96 -6 C110 12 122 30 140 45 Z"/><path fill="#0A0A0A" d="M34 19 C30 26 20 30 10 38 C20 37 28 37 36 38 C32 44 30 52 32 60 C38 52 44 44 50 36 Z"/><path fill="#0A0A0A" d="M136 94 C127 103 113 109 94 113 C109 104 117 98 122 94 Z"/><path fill="#FFFFFF" d="M146 56 C155 52 167 53 178 60 C166 60 155 60 146 56 Z"/><path fill="#FFFFFF" d="M195 80 C183 89 158 94 132 92 C106 90 86 82 68 68 C88 77 112 83 136 84 C160 85 180 84 195 80 Z"/></g></svg><span class="orca-brand__t"><b>ORCA</b><small>GROWTH&nbsp;PARTNERS</small></span></a><a href="#formulario" class="btn btn--green">Candidatar-me</a></div></div></nav>
 
 <section class="hero"><div class="container">
   <div class="qual-badge anim"><div class="qual-badge__icon"><img src="https://assets.cdn.filesafe.space/cg9rclaXapFY2CSZuhem/media/6a2c37acadacee7c3e6c8ee3.svg" alt="Shopify" style="width:22px;height:auto;display:block;"></div><div class="qual-badge__text"><span class="qual-badge__small">Para lojas Shopify</span><strong>acima dos 10.000€/mês</strong></div></div>
