@@ -259,11 +259,13 @@ p.addEventListener('click',go);p.addEventListener('keydown',function(e){if(e.key
 
 // --- SCROLL ANIMATIONS (fade-in suave ao scroll) ---
 (function(){
-  var all=document.querySelectorAll('.anim');
-  if(!('IntersectionObserver' in window)){all.forEach(function(el){el.classList.add('visible');});return;}
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.anim').forEach(function(el){el.classList.add('visible');});return;}
   var io=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -8% 0px'});
   function obs(){document.querySelectorAll('.anim:not(.visible)').forEach(function(el){io.observe(el);});}
   obs(); window.addEventListener('load',obs);
+  [400,1200,2500,5000].forEach(function(d){setTimeout(obs,d);});
+  function fb(){document.querySelectorAll('.anim:not(.visible)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight*0.95&&r.bottom>0)el.classList.add('visible');});}
+  window.addEventListener('scroll',fb,{passive:true});
 })();
 
 // --- GHL ROW FIX ---

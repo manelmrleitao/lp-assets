@@ -186,10 +186,15 @@ canvas#ocean{position:fixed;inset:0;z-index:0;pointer-events:none;}
     var gx=innerWidth/2,gy=200,vx=gx,vy=gy;
     addEventListener('mousemove',function(e){gx=e.clientX;gy=e.clientY;gl.style.opacity='1';},{passive:true});
     (function lp(){vx+=(gx-vx)*.1;vy+=(gy-vy)*.1;gl.style.left=vx+'px';gl.style.top=vy+'px';requestAnimationFrame(lp);})();}
-  /* fade-in no scroll */
-  var els=document.querySelectorAll('.anim');
-  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -8% 0px'});els.forEach(function(el){io.observe(el);});}
-  else{els.forEach(function(el){el.classList.add('visible');});}
+  /* fade-in no scroll — re-observa porque o GHL pode re-montar o DOM depois do script correr */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
+    var obsAnim=function(){document.querySelectorAll('.anim:not(.visible)').forEach(function(el){io.observe(el);});};
+    obsAnim();[400,1200,2500,5000].forEach(function(d){setTimeout(obsAnim,d);});
+    window.addEventListener('load',obsAnim);
+    var fb=function(){document.querySelectorAll('.anim:not(.visible)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight*0.95&&r.bottom>0)el.classList.add('visible');});};
+    window.addEventListener('scroll',fb,{passive:true});
+  } else {document.querySelectorAll('.anim').forEach(function(el){el.classList.add('visible');});}
 })();
 </script>
 <script>
