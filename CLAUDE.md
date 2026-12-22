@@ -60,7 +60,30 @@ Landing page de candidatura para consultoria de e-commerce (Shopify). Público-a
 
 ---
 
-## Formulário GHL
+## Surveys passo a passo (Dez 2026)
+
+As duas LPs usam agora **surveys GHL** (uma pergunta de cada vez) em vez do form inline:
+
+| Survey | ID | Onde | Estilo |
+|---|---|---|---|
+| Candidatura — Passo a Passo | `bpOqRCTzNV1NVAd3sjRB` | LP ao vivo (ghl-part1, inline + popup) | verde (#29c97a→#6aebaf→#9ef5d0) |
+| Candidatura — Orca | `1YARqELpob9KZFHyzAc3` | LP Orca (orca-part2) | azul (#0ea5e9→#7dd3fc→#e0f2fe) |
+
+- 10 slides: Nome+Apelido / Email / Nome do negócio / Faturação / Há quanto tempo / Investes em ads / Disposto a investir / Quando começas / Maior desafio / Expectativa + RGPD. Mesmos custom fields do form antigo (dados caem nos mesmos campos do contacto).
+- Embed: `https://api.leadconnectorhq.com/widget/survey/{ID}` em iframe (min-height 560px) + `form_embed.js`.
+- Settings de cada survey: redirect `https://manelmrleitao.com/candidatura-obrigado` (a Orca passará para o /candidatura-obrigado do domínio novo quando existir), Pixel `1901126810554894`, Save progress ON, Partial submissions ON.
+- Estilo: Advanced → Custom CSS no survey builder (dark; botões Next/Submit `.ghl-btn.ghl-footer-next`/`.ghl-submit-btn` são DIVs; seta SVG precisa `stroke:#000 !important`).
+- Workflow "Lead Capture and Notification" tem trigger **Survey Submitted** com filtro "Survey is any of" = ambas as surveys (além do trigger Form submitted antigo).
+- O form antigo `kUBQa9Ttoa4dTjkE15db` continua a existir (recursos/backup) mas já não está embebido em nenhuma LP.
+
+## Logo Orca (Dez 2026)
+
+- Fonte: artifact claude.ai "Orca Partners — Logo" (v4 = o escolhido; variante "Growth Partners").
+- Assets no repo: `orca-symbol.svg` (símbolo quadrado arredondado branco com orca) e `orca-logo-growth-neg.svg` (horizontal completo, wordmark branco p/ fundo escuro).
+- Na LP Orca: navbar = símbolo inline + "ORCA / GROWTH PARTNERS" em Syncopate (classe `.orca-brand`, fonte adicionada ao link Google Fonts do part1); footer = símbolo 26px antes do ©.
+- Armadilha GHL: o builder re-monta o DOM depois dos scripts → observers de `.anim` morrem. Fix nos dois orca-part*: retries `[400,1200,2500,5000]` + fallback no evento scroll.
+
+## Formulário GHL (antigo — referência)
 
 **Form ID:** `kUBQa9Ttoa4dTjkE15db`
 **Form name:** Candidatura Mentoria LP
