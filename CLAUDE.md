@@ -71,6 +71,7 @@ As duas LPs usam agora **surveys GHL** (uma pergunta de cada vez) em vez do form
 
 - 10 slides: Nome+Apelido / Email / Nome do negócio / Faturação / Há quanto tempo / Investes em ads / Disposto a investir / Quando começas / Maior desafio / Expectativa + RGPD. Mesmos custom fields do form antigo (dados caem nos mesmos campos do contacto).
 - Embed: `https://api.leadconnectorhq.com/widget/survey/{ID}` em iframe (min-height 560px) + `form_embed.js`.
+- **Textos em PT (Dez 2026):** botões no painel Styles → Footer → Button Text: Previous="Voltar", Next="Seguinte", Submit="Enviar" (limite 16 chars). As mensagens de validação ("X is required") não têm opção nativa de idioma — as duas surveys têm um script no Advanced → Footer HTML (MutationObserver) que traduz: "… is required"→"Campo obrigatório", emails inválidos→PT, contador "1 of 10"→"1 de 10".
 - Settings de cada survey: redirect `https://manelmrleitao.com/candidatura-obrigado` (a Orca passará para o /candidatura-obrigado do domínio novo quando existir), Pixel `1901126810554894`, Save progress ON, Partial submissions ON.
 - Estilo: Advanced → Custom CSS no survey builder (dark; botões Next/Submit `.ghl-btn.ghl-footer-next`/`.ghl-submit-btn` são DIVs; seta SVG precisa `stroke:#000 !important`).
 - Workflow "Lead Capture and Notification" tem trigger **Survey Submitted** com filtro "Survey is any of" = ambas as surveys (além do trigger Form submitted antigo).
